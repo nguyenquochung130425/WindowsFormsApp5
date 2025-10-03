@@ -40,9 +40,7 @@
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvSinhVien)).BeginInit();
             this.SuspendLayout();
-            // 
-            // lblTitle
-            // 
+           
             this.lblTitle.AutoSize = true;
             this.lblTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold);
             this.lblTitle.ForeColor = System.Drawing.Color.Blue;
@@ -51,9 +49,7 @@
             this.lblTitle.Size = new System.Drawing.Size(436, 36);
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "Quản Lý Thông Tin Sinh Viên";
-            // 
-            // groupBox1
-            // 
+             
             this.groupBox1.Controls.Add(this.cboKhoa);
             this.groupBox1.Controls.Add(this.label5);
             this.groupBox1.Controls.Add(this.txtDiemTB);
@@ -71,9 +67,7 @@
             this.groupBox1.TabIndex = 1;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Thông Tin Sinh Viên";
-            // 
-            // cboKhoa
-            // 
+             
             this.cboKhoa.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboKhoa.FormattingEnabled = true;
             this.cboKhoa.Items.AddRange(new object[] {
@@ -84,34 +78,26 @@
             this.cboKhoa.Name = "cboKhoa";
             this.cboKhoa.Size = new System.Drawing.Size(130, 24);
             this.cboKhoa.TabIndex = 10;
-            // 
-            // label5
-            // 
+            
             this.label5.AutoSize = true;
             this.label5.Location = new System.Drawing.Point(10, 183);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(95, 16);
             this.label5.TabIndex = 9;
             this.label5.Text = "Chuyên Ngành";
-            // 
-            // txtDiemTB
-            // 
+            
             this.txtDiemTB.Location = new System.Drawing.Point(100, 140);
             this.txtDiemTB.Name = "txtDiemTB";
             this.txtDiemTB.Size = new System.Drawing.Size(130, 22);
             this.txtDiemTB.TabIndex = 8;
-            // 
-            // label4
-            // 
+            
             this.label4.AutoSize = true;
             this.label4.Location = new System.Drawing.Point(10, 143);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(59, 16);
             this.label4.TabIndex = 7;
             this.label4.Text = "Điểm TB";
-            // 
-            // rdbNu
-            // 
+             
             this.rdbNu.AutoSize = true;
             this.rdbNu.Location = new System.Drawing.Point(160, 105);
             this.rdbNu.Name = "rdbNu";
@@ -120,9 +106,7 @@
             this.rdbNu.TabStop = true;
             this.rdbNu.Text = "Nữ";
             this.rdbNu.UseVisualStyleBackColor = true;
-            // 
-            // rdbNam
-            // 
+             
             this.rdbNam.AutoSize = true;
             this.rdbNam.Location = new System.Drawing.Point(100, 105);
             this.rdbNam.Name = "rdbNam";
@@ -132,50 +116,38 @@
             this.rdbNam.Text = "Nam";
             this.rdbNam.UseVisualStyleBackColor = true;
             this.rdbNam.CheckedChanged += new System.EventHandler(this.rdbNam_CheckedChanged);
-            // 
-            // label3
-            // 
+             
             this.label3.AutoSize = true;
             this.label3.Location = new System.Drawing.Point(10, 107);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(60, 16);
             this.label3.TabIndex = 4;
             this.label3.Text = "Giới Tính";
-            // 
-            // txtHoTen
-            // 
+           
             this.txtHoTen.Location = new System.Drawing.Point(100, 65);
             this.txtHoTen.Name = "txtHoTen";
             this.txtHoTen.Size = new System.Drawing.Size(130, 22);
             this.txtHoTen.TabIndex = 3;
-            // 
-            // label2
-            // 
+             
             this.label2.AutoSize = true;
             this.label2.Location = new System.Drawing.Point(10, 68);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(52, 16);
             this.label2.TabIndex = 2;
             this.label2.Text = "Họ Tên";
-            // 
-            // txtMaSV
-            // 
+             
             this.txtMaSV.Location = new System.Drawing.Point(100, 30);
             this.txtMaSV.Name = "txtMaSV";
             this.txtMaSV.Size = new System.Drawing.Size(130, 22);
             this.txtMaSV.TabIndex = 1;
-            // 
-            // label1
-            // 
+           
             this.label1.AutoSize = true;
             this.label1.Location = new System.Drawing.Point(10, 33);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(85, 16);
             this.label1.TabIndex = 0;
             this.label1.Text = "Mã Sinh Viên";
-            // 
-            // btnThemSua
-            // 
+             
             this.btnThemSua.Location = new System.Drawing.Point(30, 300);
             this.btnThemSua.Name = "btnThemSua";
             this.btnThemSua.Size = new System.Drawing.Size(100, 30);
@@ -183,9 +155,7 @@
             this.btnThemSua.Text = "Thêm / Sửa";
             this.btnThemSua.UseVisualStyleBackColor = true;
             this.btnThemSua.Click += new System.EventHandler(this.btnThemSua_Click);
-            // 
-            // btnXoa
-            // 
+            
             this.btnXoa.Location = new System.Drawing.Point(150, 300);
             this.btnXoa.Name = "btnXoa";
             this.btnXoa.Size = new System.Drawing.Size(80, 30);
@@ -193,9 +163,7 @@
             this.btnXoa.Text = "Xóa";
             this.btnXoa.UseVisualStyleBackColor = true;
             this.btnXoa.Click += new System.EventHandler(this.btnXoa_Click);
-            // 
-            // dgvSinhVien
-            // 
+            
             this.dgvSinhVien.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvSinhVien.Location = new System.Drawing.Point(280, 60);
             this.dgvSinhVien.Name = "dgvSinhVien";
@@ -203,43 +171,33 @@
             this.dgvSinhVien.RowTemplate.Height = 24;
             this.dgvSinhVien.Size = new System.Drawing.Size(480, 220);
             this.dgvSinhVien.TabIndex = 4;
-            // 
-            // lblTongNam
-            // 
+             
             this.lblTongNam.AutoSize = true;
             this.lblTongNam.Location = new System.Drawing.Point(400, 300);
             this.lblTongNam.Name = "lblTongNam";
             this.lblTongNam.Size = new System.Drawing.Size(92, 16);
             this.lblTongNam.TabIndex = 5;
             this.lblTongNam.Text = "Tổng SV Nam";
-            // 
-            // lblTongNu
-            // 
+             
             this.lblTongNu.AutoSize = true;
             this.lblTongNu.Location = new System.Drawing.Point(580, 300);
             this.lblTongNu.Name = "lblTongNu";
             this.lblTongNu.Size = new System.Drawing.Size(80, 16);
             this.lblTongNu.TabIndex = 6;
             this.lblTongNu.Text = "Tổng SV Nữ";
-            // 
-            // txtTongNam
-            // 
+            
             this.txtTongNam.Location = new System.Drawing.Point(490, 297);
             this.txtTongNam.Name = "txtTongNam";
             this.txtTongNam.ReadOnly = true;
             this.txtTongNam.Size = new System.Drawing.Size(50, 22);
             this.txtTongNam.TabIndex = 7;
-            // 
-            // txtTongNu
-            // 
+           
             this.txtTongNu.Location = new System.Drawing.Point(670, 297);
             this.txtTongNu.Name = "txtTongNu";
             this.txtTongNu.ReadOnly = true;
             this.txtTongNu.Size = new System.Drawing.Size(50, 22);
             this.txtTongNu.TabIndex = 8;
-            // 
-            // Form1
-            // 
+           
             this.ClientSize = new System.Drawing.Size(784, 361);
             this.Controls.Add(this.txtTongNu);
             this.Controls.Add(this.txtTongNam);
